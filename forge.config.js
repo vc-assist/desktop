@@ -6,6 +6,11 @@ module.exports = {
     asar: true,
   },
   rebuildConfig: {},
+  files: [
+    "package.json",
+    "src/**",
+    "frontend/dist/**",
+  ],
   makers: [
     {
       name: '@electron-forge/maker-squirrel',
