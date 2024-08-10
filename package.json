@@ -4,9 +4,7 @@
   "version": "0.1.0",
   "main": "./src/main.js",
   "scripts": {
-    "build:frontend": "cd frontend && pnpm build",
-    "build:native-api": "cp ./src/native_api.js ./frontend/dist/native_api.js",
-    "build": "pnpm build:frontend && pnpm build:native-api",
+    "build": "cd frontend && pnpm build",
     "start": "electron-forge start --",
     "package": "electron-forge package",
     "make": "electron-forge make"
