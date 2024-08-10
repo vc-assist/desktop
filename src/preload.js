@@ -60,6 +60,15 @@ const api = {
     */
   onWebviewClosed: async (fn) => {
     return streamIpcCall("on-webview-closed", fn)
+  },
+
+  safeArea: async () => {
+    return {
+      top: 0,
+      left: 0,
+      bottom: 0,
+      right: 0,
+    }
   }
 }
 
