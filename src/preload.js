@@ -62,13 +62,18 @@ const api = {
     return streamIpcCall("on-webview-closed", fn)
   },
 
-  safeArea: async () => {
-    return {
+  /**
+    * @param fn {(safeArea: import("../frontend/ui/foundation").SafeArea) => void}
+    * @returns {Promise<() => Promise<void>>}
+    */
+  onSafeAreaChange: async (fn) => {
+    fn({
       top: 0,
-      left: 0,
       bottom: 0,
+      left: 0,
       right: 0,
-    }
+    })
+    return Promise.resolve(() => Promise.resolve())
   }
 }
 

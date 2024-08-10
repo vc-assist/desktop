@@ -119,9 +119,9 @@ app.whenReady().then(() => {
       }
 
       const win = browser
-      win.addListener("closed", callback)
+      win.addListener("closed", () => callback())
       return () => {
-        win.removeListener("closed", callback);
+        win.removeListener("closed", () => callback());
       };
     }
   )
