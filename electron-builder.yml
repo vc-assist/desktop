@@ -1,0 +1,17 @@
+appId: "com.vcassist.vcassist"
+productName: "VC Assist"
+
+directories:
+  output: dist
+  buildResources: buildResources
+
+mac: 
+  category: "public.app-category.utilities"
+
+linux:
+  target: AppImage
+  icon: "frontend/dist/favicon.svg"
+
+files:
+  - src/**
+  - frontend/dist/**

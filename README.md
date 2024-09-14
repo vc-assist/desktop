@@ -9,9 +9,7 @@ git submodule update --init --recursive
 pnpm install
 
 pnpm build
-pnpm start
-# or if you want to use a vite devserver
-pnpm start --dev
+pnpm dev
 ```
 
 ## Project structure
@@ -25,11 +23,11 @@ pnpm start --dev
    - `ipc-renderer.js` - the renderer process side of the wrapper for RPC calls around `ipc`
    - `main.js` - the main process entrypoint
    - `preload.js` - the renderer process entrypoint
-- `forge.config.js` - configures [electron-forge](https://www.electronforge.io/config/configuration)
+- `electron-builder.yml` - configures [electron-builder](https://www.electron.build/configuration/configuration)
 
 ## Commands
 
 - `pnpm build` - builds the `frontend`, resulting artifacts are in `frontend/dist`.
-- `pnpm start` - runs the electron app on the result of `pnpm build`
-- `pnpm start --dev` - runs the electron app on a frontend hosted on `http://localhost:5173` (useful if you have a vite devserver running elsewhere)
+- `pnpm dev` - runs the electron app on a website hosted on `http://localhost:5173` (useful if you have a vite devserver running elsewhere).
+- `pnpm dist` - packages & builds app installer.
 

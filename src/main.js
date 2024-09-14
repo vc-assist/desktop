@@ -15,7 +15,7 @@ function dev(win) {
   * @param {BrowserWindow} win
   */
 function prod(win) {
-  const dir = path.join(__dirname, "..", "frontend", "dist", "index.html")
+  const dir = path.join(app.getAppPath(), "frontend", "dist", "index.html")
   win.loadURL(new URL(dir, "file://").toString());
   win.webContents.openDevTools()
   console.log("Loading production code...")
