@@ -21,9 +21,10 @@ async function prod(win) {
   console.log("Loading production code...")
 
   const dir = path.join(app.getAppPath(), "frontend", "dist", "index.html")
-  win.loadURL(new URL(dir, "file://").toString());
+  await win.loadURL(new URL(dir, "file://").toString());
+
+  await new Promise((r) => setTimeout(r, 500))
   await loadLocalStorage(win)
-  win.reload()
   await saveLocalStorageDaemon(win)
 }
 
