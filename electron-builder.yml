@@ -3,10 +3,11 @@ productName: "VC Assist"
 
 directories:
   output: dist
-  buildResources: buildResources
+  buildResources: static
 
 mac: 
   category: "public.app-category.utilities"
+  icon: icon.png
 
 linux:
   target: AppImage
