@@ -1,3 +1,5 @@
+// @ts-check
+
 const { ipcMain } = require("electron")
 
 /**
@@ -15,7 +17,7 @@ function narrowError(err) {
   * Handles a unary ipc call.
   *
   * @param {string} name
-  * @param {(e: Electron.IpcMainInvokeEvent, ...args: unknown[]) => unknown} fn
+  * @param {(e: Electron.IpcMainInvokeEvent, ...args: any[]) => unknown} fn
   */
 function handleUnaryIpc(name, fn) {
   ipcMain.on(name, async (ev, ...args) => {

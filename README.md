@@ -23,6 +23,7 @@ pnpm dev
    - `ipc-renderer.js` - the renderer process side of the wrapper for RPC calls around `ipc`
    - `main.js` - the main process entrypoint
    - `preload.js` - the renderer process entrypoint
+   - `localstorage.js` - manual handling of local storage save behavior (workaround for [#22048](https://github.com/electron/electron/issues/22048))
 - `electron-builder.yml` - configures [electron-builder](https://www.electron.build/configuration/configuration)
 
 ## Commands

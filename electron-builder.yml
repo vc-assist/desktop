@@ -10,7 +10,7 @@ mac:
 
 linux:
   target: AppImage
-  icon: "frontend/dist/favicon.svg"
+  icon: static/icon.svg
 
 files:
   - src/**
